@@ -1,0 +1,63 @@
+```
+Timestamp,Consent,Grade,Strand,Sex,ScreenHours,SleepHours,Bedtime,TopApp,RestedScore,SleepyDays
+2026-11-02 08:30,"Yes, I agree",Grade 12,HUMSS,Prefer not to say,9.3,5.1,After 12 MN,YouTube,2,5 or more
+2026-11-02 09:30,"Yes, I agree",Grade 11,GAS,Male,8.3,5.1,9–10 PM,Other,3,5 or more
+2026-11-02 10:00,"Yes, I agree",Grade 11,TVL,Male,2.7,9.4,11 PM–12 MN,Mobile games,5,1–2
+2026-11-02 11:20,"Yes, I agree",Grade 12,HUMSS,Male,7.3,6.8,9–10 PM,TikTok,3,5 or more
+2026-11-02 11:50,"Yes, I agree",Grade 11,STEM,Female,8.4,4.5,After 12 MN,TikTok,1,5 or more
+2026-11-02 12:20,"Yes, I agree",Grade 11,Other,Prefer not to say,11.1,4.2,10–11 PM,YouTube,3,5 or more
+2026-11-02 14:00,"Yes, I agree",Grade 12,TVL,Female,5.6,4.7,After 12 MN,TikTok,2,5 or more
+2026-11-02 15:20,"Yes, I agree",Grade 11,STEM,Male,1.7,8.5,Before 9 PM,TikTok,5,1–2
+2026-11-02 15:45,"Yes, I agree",Grade 11,TVL,Female,6.3,8.3,9–10 PM,Facebook/Messenger,4,1–2
+2026-11-02 18:20,"Yes, I agree",Grade 11,STEM,Female,7.8,6.5,11 PM–12 MN,TikTok,3,5 or more
+2026-11-02 19:00,"Yes, I agree",Grade 11,ABM,Male,3.0,9.4,9–10 PM,YouTube,4,5 or more
+2026-11-02 19:20,"Yes, I agree",Grade 11,TVL,Male,9.5,6.2,10–11 PM,Other,2,5 or more
+2026-11-03 08:15,"Yes, I agree",Grade 12,STEM,Male,6.5,6.4,11 PM–12 MN,Mobile games,4,3–4
+2026-11-03 09:00,"Yes, I agree",Grade 12,STEM,Male,7.7,4.6,11 PM–12 MN,Other,3,5 or more
+2026-11-03 09:20,No,,,,,,,,,
+2026-11-03 10:00,"Yes, I agree",Grade 11,HUMSS,Male,10.6,3.9,11 PM–12 MN,Instagram,1,5 or more
+2026-11-03 13:20,"Yes, I agree",Grade 11,STEM,Female,7.6,6.8,9–10 PM,TikTok,2,5 or more
+2026-11-03 14:30,"Yes, I agree",Grade 11,TVL,Male,5.7,8.1,9–10 PM,TikTok,4,3–4
+2026-11-03 14:50,"Yes, I agree",Grade 11,ABM,Female,6.7,5.9,10–11 PM,TikTok,1,5 or more
+2026-11-03 16:20,"Yes, I agree",Grade 11,TVL,Male,9.5,5.7,After 12 MN,Facebook/Messenger,,3–4
+2026-11-03 16:20,"Yes, I agree",Grade 11,GAS,Male,9.1,5.3,Before 9 PM,Other,1,5 or more
+2026-11-03 16:20,"Yes, I agree",Grade 11,STEM,Female,5.5,5.8,10–11 PM,YouTube,3,5 or more
+2026-11-03 17:40,"Yes, I agree",Grade 11,Other,Male,8.9,4.0,10–11 PM,Instagram,1,5 or more
+2026-11-03 18:30,"Yes, I agree",Grade 12,GAS,Female,10.0,6.5,10–11 PM,TikTok,3,5 or more
+2026-11-03 19:10,"Yes, I agree",Grade 12,GAS,Female,4.3,6.6,9–10 PM,TikTok,5,1–2
+2026-11-04 08:30,"Yes, I agree",Grade 12,STEM,Male,6.8,7.2,10–11 PM,Facebook/Messenger,4,5 or more
+2026-11-04 09:15,"Yes, I agree",Grade 12,STEM,Female,6.4,7.1,After 12 MN,YouTube,4,5 or more
+2026-11-04 09:30,"Yes, I agree",Grade 12,HUMSS,Male,3.3,6.8,11 PM–12 MN,Mobile games,4,1–2
+2026-11-04 10:00,"Yes, I agree",Grade 12,TVL,Male,6.4,7.2,10–11 PM,Instagram,3,5 or more
+2026-11-04 10:30,"Yes, I agree",Grade 12,TVL,Female,6.5,7.2,Before 9 PM,Facebook/Messenger,3,5 or more
+2026-11-04 11:20,"Yes, I agree",Grade 11,GAS,Male,9.1,4.4,11 PM–12 MN,TikTok,3,5 or more
+2026-11-04 12:10,"Yes, I agree",Grade 12,STEM,Male,9.9,3.0,10–11 PM,Mobile games,1,5 or more
+2026-11-04 14:40,"Yes, I agree",Grade 12,ABM,Male,5.8,7.8,9–10 PM,Instagram,4,3–4
+2026-11-04 16:45,"Yes, I agree",Grade 11,HUMSS,Female,9.8,5.3,10–11 PM,Mobile games,2,5 or more
+2026-11-04 17:10,"Yes, I agree",Grade 12,STEM,Female,10.5,5.2,11 PM–12 MN,Instagram,2,5 or more
+2026-11-04 17:45,"Yes, I agree",Grade 11,STEM,Male,30,5.2,10–11 PM,TikTok,1,5 or more
+2026-11-04 19:50,"Yes, I agree",Grade 11,STEM,Female,7.7,5.5,After 12 MN,Instagram,3,3–4
+2026-11-05 08:10,"Yes, I agree",Grade 11,HUMSS,Male,5.1,8.4,9–10 PM,Facebook/Messenger,5,3–4
+2026-11-05 10:10,"Yes, I agree",Grade 11,ABM,Female,5.2,5.6,10–11 PM,Facebook/Messenger,4,5 or more
+2026-11-05 13:45,"Yes, I agree",Grade 11,TVL,Female,9.6,3.7,9–10 PM,TikTok,1,5 or more
+2026-11-05 14:10,"Yes, I agree",Grade 11,STEM,Female,9.5,4.4,After 12 MN,TikTok,2,5 or more
+2026-11-05 14:10,No,,,,,,,,,
+2026-11-05 14:50,"Yes, I agree",Grade 12,STEM,Male,8.5,7.1,10–11 PM,TikTok,3,5 or more
+2026-11-05 16:00,"Yes, I agree",Grade 12,STEM,Male,6.7,6.6,10–11 PM,Instagram,4,5 or more
+2026-11-05 16:15,"Yes, I agree",Grade 11,TVL,Male,4.1,5.8,10–11 PM,TikTok,4,5 or more
+2026-11-05 16:50,"Yes, I agree",Grade 11,STEM,Female,8.8,6.0,11 PM–12 MN,YouTube,1,5 or more
+2026-11-05 18:30,"Yes, I agree",Grade 11,GAS,Female,6.0,7.9,After 12 MN,Facebook/Messenger,3,3–4
+2026-11-05 19:10,"Yes, I agree",Grade 12,HUMSS,Male,6.7,5.1,10–11 PM,YouTube,4,3–4
+2026-11-05 19:20,"Yes, I agree",Grade 12,ABM,Female,3.8,8.3,9–10 PM,YouTube,3,5 or more
+2026-11-06 09:45,"Yes, I agree",Grade 11,HUMSS,Female,9.3,5.0,After 12 MN,Mobile games,3,1–2
+2026-11-06 10:00,"Yes, I agree",Grade 12,STEM,Female,5.1,5.8,Before 9 PM,Mobile games,3,3–4
+2026-11-06 11:10,"Yes, I agree",Grade 11,GAS,Female,5.1,7.9,11 PM–12 MN,Other,5,1–2
+2026-11-06 11:30,"Yes, I agree",Grade 11,STEM,Female,2.7,8.1,Before 9 PM,YouTube,5,1–2
+2026-11-06 13:10,"Yes, I agree",Grade 12,HUMSS,Female,6.3,8 hrs,Before 9 PM,YouTube,3,5 or more
+2026-11-06 14:00,"Yes, I agree",Grade 11,STEM,Female,10.6,5.4,9–10 PM,TikTok,3,5 or more
+2026-11-06 16:30,"Yes, I agree",Grade 12,TVL,Male,5.8,5.3,9–10 PM,TikTok,2,5 or more
+2026-11-06 16:50,"Yes, I agree",Grade 12,ABM,Male,3.5,9.0,11 PM–12 MN,Other,4,3–4
+2026-11-06 17:20,"Yes, I agree",Grade 12,ABM,Female,7.8,4.5,10–11 PM,TikTok,3,5 or more
+2026-11-06 18:10,"Yes, I agree",Grade 12,STEM,Female,6.1,6.7,After 12 MN,YouTube,4,3–4
+2026-11-06 19:20,"Yes, I agree",Grade 11,STEM,Male,7.2,5.9,9–10 PM,TikTok,3,5 or more
+```
